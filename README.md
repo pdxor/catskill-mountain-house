@@ -22,6 +22,7 @@ npm run build
 - `scripts/build_scene.py`: reproducible Blender geometry, terrain and GLB export. Update its root path when moving the project; execute through Blender MCP.
 - `scripts/fetch_terrain.py`: terrain and imagery acquisition, adapted from the Windham twin.
 - `scripts/forest.py`: deterministic tree placement adapted from Windham.
+- `scripts/blender_forest.py`: add those tree placements to the editable Blender scene and pack imagery.
 - `public/assets/hotel.glb`, `terrain.glb`: browser assets.
 - `public/assets/provenance.json`: sources, attribution and uncertainty.
 
