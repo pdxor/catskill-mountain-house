@@ -1,0 +1,16 @@
+import {chromium} from '@playwright/test';
+import fs from 'node:fs';
+const url=process.env.TEST_URL||'http://127.0.0.1:5188';
+const browser=await chromium.launch({channel:'chrome',headless:true,args:['--use-angle=d3d11']});
+fs.mkdirSync('evidence',{recursive:true});const reports=[];
+for(const mobile of [false,true]){
+ const page=await browser.newPage({viewport:mobile?{width:390,height:844}:{width:1440,height:1000},isMobile:mobile,hasTouch:mobile,deviceScaleFactor:1});const errors=[];
+ page.on('pageerror',e=>errors.push(String(e)));page.on('response',r=>{if(r.status()>=400&&r.url().startsWith(url))errors.push(`${r.status()} ${r.url()}`)});
+ await page.goto(url);await page.waitForFunction(()=>window.twin?.ready,{timeout:90000});await page.waitForTimeout(1500);
+ await page.screenshot({path:`evidence/${mobile?'phone':'desktop'}-arrival.png`});
+ for(const view of ['piazza','dining','landscape']){await page.locator(`[data-view="${view}"]`).click();await page.waitForTimeout(2100);if(await page.evaluate(()=>window.twin.view)!==view)throw Error('View did not change');await page.screenshot({path:`evidence/${mobile?'phone':'desktop'}-${view}.png`})}
+ await page.locator('#archive').click();if(!await page.locator('#archive-dialog').isVisible())throw Error('Archive not visible');await page.locator('#archive-dialog .close').click();await page.locator('#sources').click();await page.locator('#sources-dialog .close').click();
+ if(!mobile){await page.locator('#trees').click();if(await page.locator('#trees').getAttribute('aria-pressed')!=='false')throw Error('Tree toggle failed')}
+ const report={mobile,errors,state:await page.evaluate(()=>window.twin),overflow:await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)};reports.push(report);await page.close();
+}
+await browser.close();fs.writeFileSync('evidence/check.json',JSON.stringify(reports,null,2));console.log(JSON.stringify(reports,null,2));if(reports.some(r=>r.errors.length||r.overflow))process.exit(1);

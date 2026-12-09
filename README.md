@@ -1,0 +1,32 @@
+# Catskill Mountain House
+
+A browser-based historical reconstruction around 1900, made with Blender MCP and Three.js. Real elevation and modern satellite imagery cover roughly 3.6 × 3.2 km around Pine Orchard. Inspired by the Metta Earth / Big Hollow Green landscape pipeline and the Windham digital twin.
+
+## Explore
+
+Four camera experiences: the hotel, the elevated piazza, an interpretive dining room and the regional escarpment. Drag to orbit, scroll to zoom; touch gestures supported. The archive and source notes distinguish historical evidence from inferred details. Tree visibility can be toggled on desktop.
+
+## Build
+
+```sh
+npm ci
+npm run dev
+npm run build
+```
+
+`npm test` runs desktop and mobile Chrome checks against localhost:5188 (override with TEST_URL). Requires Chrome installed. Production is static `dist/`; no API keys required. Netlify configuration is included; `.netlify/` is excluded from Git.
+
+## Source assets
+
+- `catskill-mountain-house.blend`: editable Blender source.
+- `scripts/build_scene.py`: reproducible Blender geometry, terrain and GLB export. Update its root path when moving the project; execute through Blender MCP.
+- `scripts/fetch_terrain.py`: terrain and imagery acquisition, adapted from the Windham twin.
+- `scripts/forest.py`: deterministic tree placement adapted from Windham.
+- `public/assets/hotel.glb`, `terrain.glb`: browser assets.
+- `public/assets/provenance.json`: sources, attribution and uncertainty.
+
+The 286-foot frontage and courtyard arrangement are interpreted from the published plan. Exterior photos inform the colonnade, windows, shutters and raised central roofline. Interiors are interpretive, not scans; no independently verified enclosed-interior photograph was found. A historical piazza photograph and floor plan are linked in the archive. A magazine dining-room photograph is listed only as an unconfirmed lead.
+
+Terrain uses Mapzen Terrarium / AWS Open Data. Satellite attribution: Esri, Maxar, Earthstar Geographics and the GIS User Community. A small foundation pad is authored; model placement is approximate. Trees use present-day canopy colors and do not claim a historic planting inventory. Contemporary imagery and reconstructed architecture deliberately represent different dates. See the source manifest before reusing third-party material.
+
+The two historical photographs are from the Library of Congress Detroit Publishing collection, which lists no known restrictions on publication: https://www.loc.gov/pictures/item/2016810546/.

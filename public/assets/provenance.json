@@ -1,0 +1,18 @@
+{
+  "title": "Catskill Mountain House — circa 1900 historical reconstruction",
+  "created": "2026-12-09",
+  "origin": {"latitude":42.195,"longitude":-74.03472,"accuracy":"Approximate geographic registration; not surveyed"},
+  "architecture": {"method":"Procedural Blender reconstruction through Blender MCP", "frontageMeters":87,"columns":13,"accuracy":"Photo-informed massing; plan-informed layout; dimensions and details partly inferred"},
+  "interior": {"method":"Interpretive dining room and lounge","verifiedInteriorPhotos":0,"evidence":"Published floor plan and piazza photograph; dining-room photo lead not independently identified","inferred":["furniture","finishes","lighting","window details","room heights"]},
+  "sources": [
+    {"title":"Detroit Publishing Co., Catskill Mountain House, 1900–1910","url":"https://www.loc.gov/pictures/item/2016810546/","use":"Exterior photographs; two JPEG reproductions","rights":"No known restrictions on publication","assets":["archive-east.jpg","archive-front.jpg"]},
+    {"title":"Courtney Allen, Catskill Mountain House: Social-Spatial Delineations in an Iconic American Landscape, 2014","url":"https://www.pioneeramerica.org/past2014/past2014artallen.html","use":"Figure 8 floor plan, figure 9 piazza image; research reference only, not republished"},
+    {"title":"Vedder Research Library — Catskill Mountain House Collection","url":"https://vedderresearchlibrary.org/catskill-mountain-house-collection","use":"Archival collection discovery"},
+    {"title":"Tuxedo Park Magazine, April/May 2019, page 25","url":"https://www.tuxedoparkmagazine.com/pdf/RBP-3.pdf#page=25","use":"Unverified interior-photo lead only; not used as exact model evidence"}
+  ],
+  "terrain":{"source":"Mapzen Terrarium / AWS Open Data","url":"https://registry.opendata.aws/terrain-tiles/","grid":257,"verticalExaggeration":1,"bbox":[42.181,-74.058,42.210,-74.014],"modification":"Small authored foundation pad under hotel footprint; source heights retained in terrain.json"},
+  "imagery":{"source":"Esri World Imagery","url":"https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer","credits":"Esri, Maxar, Earthstar Geographics and the GIS User Community","retrieved":"2026-12-09","period":"Modern, not 1900"},
+  "trees":{"count":14672,"method":"Seeded canopy-color-guided illustrative placements; not surveyed historical trees"},
+  "referenceCode":["bhg-digital-twin/art/pipeline/metta_terrain_samples.py","bhg-digital-twin/windham/scripts/fetch_terrain.py","bhg-digital-twin/windham/scripts/forest.py","bhg-digital-twin/windham/src/main.js","bhg-digital-twin/LANDSCAPE_PASS.md"]
+}
+
