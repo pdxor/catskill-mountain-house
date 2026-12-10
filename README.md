@@ -23,6 +23,8 @@ npm run build
 - `scripts/fetch_terrain.py`: terrain and imagery acquisition, adapted from the Windham twin.
 - `scripts/forest.py`: deterministic tree placement adapted from Windham.
 - `scripts/blender_forest.py`: add those tree placements to the editable Blender scene and pack imagery.
+- `scripts/refine_piazza.py`: apply the December 9 evening detail and texture pass after the base model/forest; run against the saved scene through Blender MCP.
+- `IMPROVEMENT_LOG.md`: nightly changes, evidence, and next priorities, including the user-supplied historian lecture.
 - `public/assets/hotel.glb`, `terrain.glb`: browser assets.
 - `public/assets/provenance.json`: sources, attribution and uncertainty.
 
