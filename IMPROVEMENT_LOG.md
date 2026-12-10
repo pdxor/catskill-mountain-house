@@ -27,3 +27,8 @@ Video: https://www.youtube.com/watch?v=1-1WuPo_wfc
 Piazza reference: https://www.pioneeramerica.org/past2014/past2014artallen.html
 Texture: https://polyhaven.com/a/brown_planks_03
 
+### Published verification and additional video lead
+
+Commit `94b8c68` is pushed. Netlify deploy `6b19fb5eab5c119304959a00` is ready, and the same six-view desktop/mobile checks passed against the live URL.
+
+The lecture at 1:10:53 discusses a photograph taken from an upstairs bedroom, attributed in the talk to Roland Van Zandt. The corresponding slide was inspected in the YouTube player at 1:10:56; the projected image is small, so treat it as a promising window/interior-view lead, not a dimensionally usable reference yet. Seek the original photograph before modeling a bedroom from it. Link: https://www.youtube.com/watch?v=1-1WuPo_wfc&t=4253s
