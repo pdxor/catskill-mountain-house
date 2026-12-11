@@ -1,5 +1,5 @@
 {
-  "title": "Catskill Mountain House \u2014 circa 1900 historical reconstruction",
+  "title": "Catskill Mountain House — circa 1900 historical reconstruction",
   "created": "2026-12-09",
   "origin": {
     "latitude": 42.195,
@@ -10,7 +10,13 @@
     "method": "Procedural Blender reconstruction through Blender MCP",
     "frontageMeters": 87,
     "columns": 13,
-    "accuracy": "Photo-informed massing; plan-informed layout; dimensions and details partly inferred"
+    "accuracy": "Photo-informed massing; plan-informed layout; dimensions and details partly inferred",
+    "capitals": {
+      "updated": "2026-12-10",
+      "reference": "Courtney Allen 2014 figure 9 piazza photograph",
+      "details": "Two leaf tiers, paired volutes, bell and neck moldings, concave-sided abacus",
+      "uncertainty": "Photo-informed classical interpretation; exact leaf carving, profiles and dimensions are not measured"
+    }
   },
   "interior": {
     "method": "Interpretive dining room and lounge",
@@ -26,7 +32,7 @@
   },
   "sources": [
     {
-      "title": "Detroit Publishing Co., Catskill Mountain House, 1900\u20131910",
+      "title": "Detroit Publishing Co., Catskill Mountain House, 1900–1910",
       "url": "https://www.loc.gov/pictures/item/2016810546/",
       "use": "Exterior photographs; two JPEG reproductions",
       "rights": "No known restrictions on publication",
@@ -41,7 +47,7 @@
       "use": "Figure 8 floor plan, figure 9 piazza image; research reference only, not republished"
     },
     {
-      "title": "Vedder Research Library \u2014 Catskill Mountain House Collection",
+      "title": "Vedder Research Library — Catskill Mountain House Collection",
       "url": "https://vedderresearchlibrary.org/catskill-mountain-house-collection",
       "use": "Archival collection discovery"
     },

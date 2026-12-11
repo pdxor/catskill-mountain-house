@@ -32,3 +32,14 @@ Texture: https://polyhaven.com/a/brown_planks_03
 Commit `94b8c68` is pushed. Netlify deploy `6b19fb5eab5c119304959a00` is ready, and the same six-view desktop/mobile checks passed against the live URL.
 
 The lecture at 1:10:53 discusses a photograph taken from an upstairs bedroom, attributed in the talk to Roland Van Zandt. The corresponding slide was inspected in the YouTube player at 1:10:56; the projected image is small, so treat it as a promising window/interior-view lead, not a dimensionally usable reference yet. Seek the original photograph before modeling a bedroom from it. Link: https://www.youtube.com/watch?v=1-1WuPo_wfc&t=4253s
+
+
+## December 10, 2026 — Corinthian capital refinement
+
+Initial Git working tree was clean. Inspected the live exterior, dining room, promenade and capital close-ups, then compared the capitals with Courtney Allen (2014), figure 9, the historical piazza photograph: https://www.pioneeramerica.org/past2014/past2014artallen.html .
+
+Blender MCP replaced 130 isolated primitive capital components with thirteen instances of one shared mesh. Each has two tiers of curved acanthus leaves, paired scrolls, bell and neck moldings and a concave-sided abacus. The exact carving, profiles and dimensions remain interpretive; the camera description and provenance explicitly say so. Preserved the existing CC0 real timber color and normal textures. No additional image rights are asserted. Reproducible script: scripts/refine_capitals.py.
+
+Hotel GLB is 4,040,640 bytes, an increase of 29,820 bytes. Export inspection confirms thirteen capital nodes share one mesh and both timber images remain embedded. Production build and git diff whitespace checks passed. Six-view local browser checks passed on desktop and emulated phone, including dining, promenade and capitals, dialogs and tree toggle: no page errors or horizontal overflow. Visually reviewed both capital close-ups. Physical-device performance was not measured. Before/after screenshots and export checks are retained locally under evidence/nightly-2026-12-10/.
+
+Next priorities: obtain the original upstairs-bedroom/window photograph identified by Jon Palmer at 1:10:53 in the user-supplied video; refine shaft fluting and painted timber appearance against dated photographs; review the published floor plan before further interior changes.
