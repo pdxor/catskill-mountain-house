@@ -43,3 +43,7 @@ Blender MCP replaced 130 isolated primitive capital components with thirteen ins
 Hotel GLB is 4,040,640 bytes, an increase of 29,820 bytes. Export inspection confirms thirteen capital nodes share one mesh and both timber images remain embedded. Production build and git diff whitespace checks passed. Six-view local browser checks passed on desktop and emulated phone, including dining, promenade and capitals, dialogs and tree toggle: no page errors or horizontal overflow. Visually reviewed both capital close-ups. Physical-device performance was not measured. Before/after screenshots and export checks are retained locally under evidence/nightly-2026-12-10/.
 
 Next priorities: obtain the original upstairs-bedroom/window photograph identified by Jon Palmer at 1:10:53 in the user-supplied video; refine shaft fluting and painted timber appearance against dated photographs; review the published floor plan before further interior changes.
+
+### Published verification
+
+Commit 045b24d pushed to GitHub. Netlify production deploy 6b1b4e2b59af54e0ca31432b is ready. All six views passed live desktop and emulated-phone browser checks, with no page errors, failed site assets or overflow. Published hotel GLB is byte-identical to the tested local export (SHA-256 4ef95ec18841e5ea2cb72d790768ec36822b76d285029b96d01c8a9c3faf371c). Live evidence retained in evidence/nightly-2026-12-10/live/.
