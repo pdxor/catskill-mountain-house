@@ -59,3 +59,7 @@ Export: 3,913,592 bytes, 127,048 bytes smaller than yesterday. Thirteen shafts s
 Production build and whitespace checks passed. Six destinations, archive/source dialogs and tree toggle passed local desktop 1440 x 1000 and emulated phone 390 x 844 checks, with no page errors, failed site assets or horizontal overflow. Reviewed the changed promenade on both screen sizes and the capital connection on desktop. Before/after screenshots and export report: evidence/nightly-2026-12-11/. An initial local test failed because the npm wrapper misrouted the port argument; restarting Vite directly on 5188 resolved it.
 
 Next priorities: locate the original Van Zandt upstairs-window photograph from the user's lecture; improve chandelier construction in the interpretive dining room (current candles lack connecting arms); compare piazza plank orientation and painted finishes against dated photographs.
+
+### Published verification
+
+Commit bff8cb4 pushed. Netlify production deploy 6b1c9e7da4d64c35cc549e8a is ready. The published hotel model is byte-identical to the tested export. All six camera views passed on the live site at desktop and emulated-phone sizes with no browser errors, failed site assets or overflow. Live screenshots and results are archived under evidence/nightly-2026-12-11/live/.
