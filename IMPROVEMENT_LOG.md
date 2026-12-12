@@ -47,3 +47,15 @@ Next priorities: obtain the original upstairs-bedroom/window photograph identifi
 ### Published verification
 
 Commit 045b24d pushed to GitHub. Netlify production deploy 6b1b4e2b59af54e0ca31432b is ready. All six views passed live desktop and emulated-phone browser checks, with no page errors, failed site assets or overflow. Published hotel GLB is byte-identical to the tested local export (SHA-256 4ef95ec18841e5ea2cb72d790768ec36822b76d285029b96d01c8a9c3faf371c). Live evidence retained in evidence/nightly-2026-12-10/live/.
+
+## December 11, 2026 — recessed fluting and layered column bases
+
+Initial Git status was clean. Opened the production twin through its six camera destinations on desktop and emulated phone. Visually inspected promenade and dining close-ups, comparing the promenade with the 1897 piazza photograph (Courtney Allen 2014, figure 9). Also reviewed figure 8 ground-floor sketch, including the front dining room and lounge, before retaining the existing interpretive interior. Source: https://www.pioneeramerica.org/past2014/past2014artallen.html .
+
+Blender MCP replaced 208 raised flute strips, thirteen faceted shafts and thirteen simple base rings with thirteen instances of shared recessed-flute and molded-base geometry. Grooves terminate softly and follow the shaft taper; layered circular moldings sit on the existing square plinths. The modeled 24 flutes, depths, profiles and taper are inferred, not measured from the photograph. Provenance and promenade text make that distinction explicit. Existing CC0 Poly Haven real timber maps remain embedded; no new photographic texture or historical material match is claimed. Reproducible pass: scripts/refine_shafts.py.
+
+Export: 3,913,592 bytes, 127,048 bytes smaller than yesterday. Thirteen shafts share one 3,168-vertex mesh; thirteen refined capitals and both timber images remain present. Web rendering reports 44 draw calls with trees on (previously 31), a modest cost for shared geometry; physical phone performance is unmeasured.
+
+Production build and whitespace checks passed. Six destinations, archive/source dialogs and tree toggle passed local desktop 1440 x 1000 and emulated phone 390 x 844 checks, with no page errors, failed site assets or horizontal overflow. Reviewed the changed promenade on both screen sizes and the capital connection on desktop. Before/after screenshots and export report: evidence/nightly-2026-12-11/. An initial local test failed because the npm wrapper misrouted the port argument; restarting Vite directly on 5188 resolved it.
+
+Next priorities: locate the original Van Zandt upstairs-window photograph from the user's lecture; improve chandelier construction in the interpretive dining room (current candles lack connecting arms); compare piazza plank orientation and painted finishes against dated photographs.

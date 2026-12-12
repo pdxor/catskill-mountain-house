@@ -34,3 +34,5 @@ The 286-foot frontage and courtyard arrangement are interpreted from the publish
 Terrain uses Mapzen Terrarium / AWS Open Data. Satellite attribution: Esri, Maxar, Earthstar Geographics and the GIS User Community. A small foundation pad is authored; model placement is approximate. Trees use present-day canopy colors and do not claim a historic planting inventory. Contemporary imagery and reconstructed architecture deliberately represent different dates. See the source manifest before reusing third-party material.
 
 The two historical photographs are from the Library of Congress Detroit Publishing collection, which lists no known restrictions on publication: https://www.loc.gov/pictures/item/2016810546/.
+
+- `scripts/refine_shafts.py` — December 11 recessed flute and molded base pass; run after the capital refinement.
