@@ -79,3 +79,7 @@ Next priorities: obtain the primary NYPL menu scan for a historically grounded t
 ### Local verification
 
 Build and whitespace checks passed. Seven-view browser checks passed at desktop 1440 x 1000 and emulated phone 390 x 844, including the new chandelier view, archive/source dialogs and tree toggle. No browser errors, failed site assets or horizontal overflow. Reviewed the dining overview and desktop/phone fixture close-ups; widened phone framing after the first visual pass. Before/after screenshots and export report retained in evidence/nightly-2026-12-12/.
+
+### Published verification
+
+Commit d60fb1e pushed. Netlify production deploy 6b1def03dc30d0ecc6471084 is ready. Published hotel GLB is byte-identical to the tested local export. All seven destinations passed live desktop and emulated-phone browser checks, with no page errors, failed site assets or overflow. Live evidence retained under evidence/nightly-2026-12-12/live/.
