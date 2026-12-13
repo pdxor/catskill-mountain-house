@@ -36,3 +36,5 @@ Terrain uses Mapzen Terrarium / AWS Open Data. Satellite attribution: Esri, Maxa
 The two historical photographs are from the Library of Congress Detroit Publishing collection, which lists no known restrictions on publication: https://www.loc.gov/pictures/item/2016810546/.
 
 - `scripts/refine_shafts.py` — December 11 recessed flute and molded base pass; run after the capital refinement.
+
+- `scripts/refine_dining_lights.py` — December 12 interpretive fixture connections; run after shaft refinement.

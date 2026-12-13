@@ -34,7 +34,12 @@
       "lighting",
       "window details",
       "room heights"
-    ]
+    ],
+    "fixtureRefinement": {
+      "updated": "2026-12-12",
+      "details": "Five existing six-arm illustrative chandeliers now have connecting brass arms, sockets, hubs and ceiling mounts",
+      "accuracy": "Geometry completion only: fixture type, fuel, layout, finish and dimensions are unverified; no interior-photo match claimed"
+    }
   },
   "sources": [
     {

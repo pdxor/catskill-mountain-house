@@ -63,3 +63,19 @@ Next priorities: locate the original Van Zandt upstairs-window photograph from t
 ### Published verification
 
 Commit bff8cb4 pushed. Netlify production deploy 6b1c9e7da4d64c35cc549e8a is ready. The published hotel model is byte-identical to the tested export. All six camera views passed on the live site at desktop and emulated-phone sizes with no browser errors, failed site assets or overflow. Live screenshots and results are archived under evidence/nightly-2026-12-11/live/.
+
+## December 12, 2026 — complete interpretive dining fixtures and fly-in
+
+Initial Git status was clean. Opened the live twin through six destinations on desktop and emulated phone, reviewed dining and promenade close-ups, and compared the existing room position with the published ground-floor sketch (Courtney Allen 2014, figure 8). The room follows the dining-side arrangement; no plan detail verifies the fixtures. The piazza remains informed by figure 9. Source: https://www.pioneeramerica.org/past2014/past2014artallen.html .
+
+Blender MCP added thirty curved connecting arms, sockets, central hubs and ceiling mounts to the five existing illustrative six-arm fixtures. This fixes visually disconnected candle forms. One added mesh keeps the pass to one extra draw call. Added an Inspect the chandelier fly-in under Inside the hotel, with wider phone framing and explicit inferred-design wording. Fixture type, fuel, layout, finish and dimensions are unverified; no historical interior match is claimed. Existing real CC0 timber color and normal images remain embedded.
+
+A new archival lead is a Catskill Mountain House dinner menu cataloged as 1900 and attributed to the NYPL Buttolph Collection by GetArchive: https://nypl.getarchive.net/media/dinner-held-by-catskill-mountain-house-at-new-york-hotel-51d475 . Its page labels it CC0/public domain, but direct image acquisition returned HTTP 403. No menu texture was imported or published. Locate the primary NYPL record and accessible scan before using it. Search results for Overlook Mountain House and modern rentals were excluded as evidence.
+
+Export checks confirm thirteen capitals, thirteen shafts, both timber images and the single fixture-connection mesh. Hotel GLB: 4,320,164 bytes (+406,572). Added geometry: 9,720 vertices; rendering reports 45 draw calls with trees on. Physical-device performance was not measured. Reproducible pass: scripts/refine_dining_lights.py.
+
+Next priorities: obtain the primary NYPL menu scan for a historically grounded table detail; locate the original Van Zandt upstairs-window photograph; verify interior fixtures against an identified photograph before claiming greater historical fidelity.
+
+### Local verification
+
+Build and whitespace checks passed. Seven-view browser checks passed at desktop 1440 x 1000 and emulated phone 390 x 844, including the new chandelier view, archive/source dialogs and tree toggle. No browser errors, failed site assets or horizontal overflow. Reviewed the dining overview and desktop/phone fixture close-ups; widened phone framing after the first visual pass. Before/after screenshots and export report retained in evidence/nightly-2026-12-12/.
