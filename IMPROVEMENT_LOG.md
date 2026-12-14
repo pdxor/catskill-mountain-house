@@ -95,3 +95,7 @@ Added hardware-capped anisotropic filtering (maximum 8) to hotel color and norma
 Build and whitespace checks passed. Seven-view local desktop 1440 x 1000 and emulated-phone 390 x 844 checks passed, including dialogs and tree toggle, without page errors, failed site assets or overflow. Reviewed the corrected promenade on both screen sizes. Before/after screenshots and export report are retained under evidence/nightly-2026-12-13/. Physical phone performance was not measured.
 
 Next priorities: obtain the primary NYPL menu scan; locate an original Van Zandt interior/window photograph; compare window sash and shutter detail with dated exterior images.
+
+### Published verification
+
+Commit 637890f pushed. Netlify production deploy 6b1f416a1f7cdb148591057a is ready. Published hotel GLB is byte-identical to the tested local export. All seven live destinations passed desktop and emulated-phone checks with no browser errors, failed site assets or overflow. Live screenshots and results are retained in evidence/nightly-2026-12-13/live/.
