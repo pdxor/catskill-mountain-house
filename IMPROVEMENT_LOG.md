@@ -83,3 +83,15 @@ Build and whitespace checks passed. Seven-view browser checks passed at desktop 
 ### Published verification
 
 Commit d60fb1e pushed. Netlify production deploy 6b1def03dc30d0ecc6471084 is ready. Published hotel GLB is byte-identical to the tested local export. All seven destinations passed live desktop and emulated-phone browser checks, with no page errors, failed site assets or overflow. Live evidence retained under evidence/nightly-2026-12-12/live/.
+
+## December 13, 2026 — transverse piazza boards and sharper material sampling
+
+Initial Git status was clean. Opened all seven live destinations on desktop and emulated phone. Reviewed the promenade and dining close-ups, the published ground-floor sketch and the 1897 piazza photograph (Courtney Allen 2014, figures 8–9). The photograph shows floorboards crossing the promenade; the prior material ran lengthwise. Source: https://www.pioneeramerica.org/past2014/past2014artallen.html .
+
+Blender MCP corrected the upper deck face's four UV corners to (northing, -easting), so the existing photographic timber runs across the piazza. Script asserts the deck bounds and verifies every other UV is unchanged. Geometry, ceiling orientation and interior floor registration are preserved. The image remains Brown Planks 03 by Rob Tuytel / Poly Haven (CC0): https://polyhaven.com/a/brown_planks_03 ; rights: https://polyhaven.com/license . One-metre repeat, board width, color and aging are interpretive; the real material image is not original hotel timber. Updated the public provenance registration and promenade description.
+
+Added hardware-capped anisotropic filtering (maximum 8) to hotel color and normal textures for clearer grazing-angle views. No extra image downloads, geometry or draw calls. Model remains 4,320,164 bytes and retains thirteen capitals, thirteen shafts, the dining-fixture assembly and both timber images. Reproducible pass: scripts/refine_deck_uv.py, after the dining-fixture pass.
+
+Build and whitespace checks passed. Seven-view local desktop 1440 x 1000 and emulated-phone 390 x 844 checks passed, including dialogs and tree toggle, without page errors, failed site assets or overflow. Reviewed the corrected promenade on both screen sizes. Before/after screenshots and export report are retained under evidence/nightly-2026-12-13/. Physical phone performance was not measured.
+
+Next priorities: obtain the primary NYPL menu scan; locate an original Van Zandt interior/window photograph; compare window sash and shutter detail with dated exterior images.

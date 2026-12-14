@@ -116,8 +116,10 @@
         "brown_planks_03_nor_gl_1k.jpg"
       ],
       "resolution": 1024,
-      "registration": "Planar world-metric UVs at 1 m repeat on floors and piazza soffit",
-      "uncertainty": "Representative timber, not original hotel material; age/color/profile inferred."
+      "registration": "Planar world-metric UVs at 1 m repeat. Piazza deck upper face uses (northing, -easting): board length runs across the promenade. Other floors and soffit keep prior registration.",
+      "uncertainty": "Representative timber, not original hotel material; age/color/profile inferred.",
+      "registrationUpdated": "2026-12-13",
+      "reference": "Courtney Allen 2014 figure 9, 1897 piazza photograph; direction inferred visually, board width not measured"
     }
   ]
 }

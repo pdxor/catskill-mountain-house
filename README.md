@@ -38,3 +38,5 @@ The two historical photographs are from the Library of Congress Detroit Publishi
 - `scripts/refine_shafts.py` — December 11 recessed flute and molded base pass; run after the capital refinement.
 
 - `scripts/refine_dining_lights.py` — December 12 interpretive fixture connections; run after shaft refinement.
+
+- `scripts/refine_deck_uv.py` — December 13 deck texture orientation; run after the dining fixture pass.
