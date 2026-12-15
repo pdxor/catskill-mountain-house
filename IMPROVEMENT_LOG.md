@@ -99,3 +99,17 @@ Next priorities: obtain the primary NYPL menu scan; locate an original Van Zandt
 ### Published verification
 
 Commit 637890f pushed. Netlify production deploy 6b1f416a1f7cdb148591057a is ready. Published hotel GLB is byte-identical to the tested local export. All seven live destinations passed desktop and emulated-phone checks with no browser errors, failed site assets or overflow. Live screenshots and results are retained in evidence/nightly-2026-12-13/live/.
+
+## December 14, 2026 — piazza shutter relief and exterior sash repair
+
+Initial Git status was clean. Opened all seven existing live destinations at desktop and emulated-phone sizes, reviewing promenade and dining close-ups. Compared the window/shutter forms with the existing LOC east-facade photograph and the 1897 piazza image; reviewed the published ground-floor sketch for the room/piazza relationship. Sources: https://www.loc.gov/pictures/item/2016810546/ and https://www.pioneeramerica.org/past2014/past2014artallen.html (figures 8–9).
+
+Blender MCP added frame stiles, three rails and twenty angled louver strips to each of thirty existing piazza-level shutter panels. The new Inspect the shutters camera exposed an older defect: exterior sash bars were behind the glazing and gaps remained beside the frames. Added jamb infill and front-facing sash bars at fifteen piazza window openings. Retained original interior-facing bars and all prior scene work. Added three material-batched meshes, rather than hundreds of individual draw calls. Slat count, depth, angle, green color, sash layout and dimensions remain inferred; other elevations retain simplified shutters. No new photographic texture is claimed. Existing real CC0 timber images and corrected deck UVs are preserved.
+
+The new fly-in is under The piazza; its phone framing is wider and the three detail buttons fit the phone layout. Updated provenance labels the interpretation. Reproducible pass: scripts/refine_shutters.py, after refine_deck_uv.py. Export is 4,886,044 bytes (+565,880), with thirteen capitals, thirteen shafts, dining-fixture assembly and both timber images confirmed present. Physical-device performance remains unmeasured.
+
+Next priorities: verify sash pane counts from a higher-resolution original before refining the other elevations; find the primary NYPL menu image and original Van Zandt interior/window photograph.
+
+### Local verification
+
+Build and whitespace checks passed. Eight-view desktop 1440 x 1000 and emulated-phone 390 x 844 checks passed, including the new shutter camera, dialogs and tree toggle. No browser errors, failed site assets or horizontal overflow. Visually reviewed the final shutter close-ups on both sizes after repairing the sash and widening the phone framing. Rendering reports 48 draw calls with trees on. Before/after screenshots and export report retained in evidence/nightly-2026-12-14/.
