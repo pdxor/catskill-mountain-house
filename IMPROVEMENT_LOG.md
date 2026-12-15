@@ -113,3 +113,7 @@ Next priorities: verify sash pane counts from a higher-resolution original befor
 ### Local verification
 
 Build and whitespace checks passed. Eight-view desktop 1440 x 1000 and emulated-phone 390 x 844 checks passed, including the new shutter camera, dialogs and tree toggle. No browser errors, failed site assets or horizontal overflow. Visually reviewed the final shutter close-ups on both sizes after repairing the sash and widening the phone framing. Rendering reports 48 draw calls with trees on. Before/after screenshots and export report retained in evidence/nightly-2026-12-14/.
+
+### Published verification
+
+Commit 6c4dc97 pushed. Netlify production deploy 6b20912995ecf2b6a53ae2d0 is ready. Published hotel GLB is byte-identical to the tested export. All eight destinations passed live desktop and emulated-phone checks with no browser errors, failed site assets or overflow. Live evidence retained in evidence/nightly-2026-12-14/live/.
