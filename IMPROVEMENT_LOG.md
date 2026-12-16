@@ -131,3 +131,7 @@ Next priorities: obtain higher-resolution sash evidence before changing pane div
 ### Local verification
 
 Build and whitespace checks passed. All eight destinations, dialogs and tree toggle passed at desktop 1440 x 1000 and emulated phone 390 x 844 with no page errors, failed local assets or horizontal overflow. Reviewed corrected shutter views on both sizes. Physical-device performance remains unmeasured. Before/after screenshots and export report retained in evidence/nightly-2026-12-15/.
+
+### Published verification
+
+Commit 5d0f006 pushed. Netlify production deploy 6b21e2dc4edfb2c828068d68 is ready. Published hotel GLB is byte-identical to the tested export. All eight live destinations passed desktop and emulated-phone browser checks, with no page errors, failed site assets or horizontal overflow. Live evidence retained under evidence/nightly-2026-12-15/live/.
