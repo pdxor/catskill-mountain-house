@@ -28,6 +28,12 @@
       "reference": "LOC exterior photographs and Courtney Allen 2014 figure 9 piazza photograph",
       "details": "Thirty piazza-level shutter panels receive stiles, three rails and twenty angled louvers each; fifteen window openings receive jamb infill and exterior sash bars in front of the glazing",
       "uncertainty": "Additive relief on inferred existing panels; count, dimensions, profile and green finish are interpretive. Other shutters remain simplified."
+    },
+    "windowClearance": {
+      "updated": "2026-12-15",
+      "scope": "Front piazza-level window row",
+      "correction": "Header bottom and sill-wall top aligned to existing glazing bounds, removing wall strips over the panes",
+      "accuracy": "Model overlap correction only; underlying window size and sash division remain inferred"
     }
   },
   "interior": {

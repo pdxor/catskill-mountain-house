@@ -117,3 +117,17 @@ Build and whitespace checks passed. Eight-view desktop 1440 x 1000 and emulated-
 ### Published verification
 
 Commit 6c4dc97 pushed. Netlify production deploy 6b20912995ecf2b6a53ae2d0 is ready. Published hotel GLB is byte-identical to the tested export. All eight destinations passed live desktop and emulated-phone checks with no browser errors, failed site assets or overflow. Live evidence retained in evidence/nightly-2026-12-14/live/.
+
+## December 15, 2026 — clear the piazza-level glazing
+
+Initial Git status was clean. Opened all eight live destinations, inspected shutter, promenade and dining views, and reviewed the existing LOC east-facade image and published floor plan. The shutter close-up exposed a remaining model defect: continuous header/sill wall bands overlapped the glass, leaving a conspicuous blank strip over the upper panes. Sources remain https://www.loc.gov/pictures/item/2016810546/ and https://www.pioneeramerica.org/past2014/past2014artallen.html (figure 8 plan). A fresh LOC web fetch failed, so this pass used the previously acquired source image rather than claiming a newly examined high-resolution original.
+
+Blender MCP aligned the front piazza-level row's header bottom and sill-wall top with the existing glazing bounds, z=9.125 and z=7.175 in Blender coordinates. Eight wall vertices changed; assertions verify all other wall vertices are unchanged. This removes 0.175 m of upper overlap and 0.055 m of lower overlap in the authored model. These are model measurements, not historical measurements. Window dimensions and pane divisions remain inferred. Reproducible pass: scripts/refine_window_clearance.py after refine_shutters.py.
+
+No extra meshes, triangles or textures; hotel GLB stays 4,886,044 bytes. Prior capitals, shafts, shutter detail and embedded real CC0 timber imagery are retained. Texture registration and source rights are unchanged; no new photographic material match is claimed.
+
+Next priorities: obtain higher-resolution sash evidence before changing pane divisions; assess the same overlap on the remaining window rows; continue the primary NYPL menu and Van Zandt interior-image research.
+
+### Local verification
+
+Build and whitespace checks passed. All eight destinations, dialogs and tree toggle passed at desktop 1440 x 1000 and emulated phone 390 x 844 with no page errors, failed local assets or horizontal overflow. Reviewed corrected shutter views on both sizes. Physical-device performance remains unmeasured. Before/after screenshots and export report retained in evidence/nightly-2026-12-15/.

@@ -42,3 +42,5 @@ The two historical photographs are from the Library of Congress Detroit Publishi
 - `scripts/refine_deck_uv.py` — December 13 deck texture orientation; run after the dining fixture pass.
 
 - `scripts/refine_shutters.py` — December 14 piazza shutter relief; run after the deck UV pass.
+
+- `scripts/refine_window_clearance.py` — December 15 front window opening clearance; run after the shutter pass.
