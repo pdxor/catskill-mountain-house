@@ -146,4 +146,8 @@ No additional geometry or textures; hotel GLB remains 4,886,044 bytes. Real CC0 
 
 ### Local verification
 
-Build and whitespace checks passed. All eight destinations, dialogs and tree toggle passed desktop 1440 x 1000 and emulated phone 390 x 844 with no page errors, failed local assets or horizontal overflow. Visually reviewed the corrected dining windows on desktop and phone and the exterior piazza. Physical-device performance remains unmeasured. Before/after views and Blender assertions retained in evidence/nightly-2026-12-16/.
+Build and whitespace checks passed. All eight destinations, dialogs and tree toggle passed desktop 1440 x 1000 and emulated phone 390 x 844 with no page errors, failed local assets or horizontal overflow. Visually reviewed the corrected dining windows on desktop, the phone dining framing and the exterior piazza. Physical-device performance remains unmeasured. Before/after views and Blender assertions retained in evidence/nightly-2026-12-16/.
+
+### Published verification
+
+Commit 7783028 pushed. Netlify production deploy 6b2356928f29b254d03a321a is ready. Published hotel GLB is byte-identical to the tested export. All eight live destinations passed desktop and emulated-phone browser checks with no page errors, failed site assets or horizontal overflow. Live evidence retained under evidence/nightly-2026-12-16/live/.
