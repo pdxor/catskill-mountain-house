@@ -30,8 +30,8 @@
       "uncertainty": "Additive relief on inferred existing panels; count, dimensions, profile and green finish are interpretive. Other shutters remain simplified."
     },
     "windowClearance": {
-      "updated": "2026-12-15",
-      "scope": "Front piazza-level window row",
+      "updated": "2026-12-16",
+      "scope": "All three main front and rear window rows; piazza-level front completed December 15, remaining five rows December 16",
       "correction": "Header bottom and sill-wall top aligned to existing glazing bounds, removing wall strips over the panes",
       "accuracy": "Model overlap correction only; underlying window size and sash division remain inferred"
     }

@@ -135,3 +135,15 @@ Build and whitespace checks passed. All eight destinations, dialogs and tree tog
 ### Published verification
 
 Commit 5d0f006 pushed. Netlify production deploy 6b21e2dc4edfb2c828068d68 is ready. Published hotel GLB is byte-identical to the tested export. All eight live destinations passed desktop and emulated-phone browser checks, with no page errors, failed site assets or horizontal overflow. Live evidence retained under evidence/nightly-2026-12-15/live/.
+
+## December 16, 2026 — clear the remaining window rows
+
+Initial Git status was clean. Opened all eight live destinations on desktop and emulated phone, reviewed exterior piazza and dining-room views against the existing LOC east-facade photograph and published ground-floor plan. Sources: https://www.loc.gov/pictures/item/2016810546/ and https://www.pioneeramerica.org/past2014/past2014artallen.html (figure 8). Existing source files were reviewed; no new archival photograph acquired tonight.
+
+Blender MCP corrected the remaining five front/rear wall rows whose header and sill bands overlapped their glazing. Forty vertices moved to existing glass bounds; assertions confirm all other wall vertices unchanged. Rows centered at z=4.05, 8.15 and 12.25 use glazing bounds center +/-0.975 m. The previously corrected front middle row is preserved. These are authored model measurements, not historical dimensions. Reproducible pass: scripts/refine_remaining_windows.py after refine_window_clearance.py.
+
+No additional geometry or textures; hotel GLB remains 4,886,044 bytes. Real CC0 timber image textures, registration, rights and historical uncertainty remain unchanged. Dining furnishings and exact sash divisions remain inferred. Next priorities: higher-resolution sash evidence, primary NYPL menu record and original Van Zandt interior imagery.
+
+### Local verification
+
+Build and whitespace checks passed. All eight destinations, dialogs and tree toggle passed desktop 1440 x 1000 and emulated phone 390 x 844 with no page errors, failed local assets or horizontal overflow. Visually reviewed the corrected dining windows on desktop and phone and the exterior piazza. Physical-device performance remains unmeasured. Before/after views and Blender assertions retained in evidence/nightly-2026-12-16/.
