@@ -163,3 +163,7 @@ Next priorities: improve the remaining simplified window trim only when supporte
 ### Local verification
 
 Production build passed (existing bundle-size advisory). Nine destinations, archive/source dialogs and tree toggle passed at 1440 x 1000 desktop and 390 x 844 emulated phone, without page errors, failed site assets or horizontal overflow. Reviewed new desktop and phone window captures. The close-up makes the remaining simplified lateral reveals visible; refining those is a next priority. Before/after evidence retained under evidence/nightly-2026-12-17/. Physical devices not tested.
+
+### Published verification
+
+Commit 50fc968 pushed. Netlify production deploy 6b2486d24deebaea1a74c7a2 is ready. Published application bundle is byte-identical to the tested build. All nine live destinations passed desktop and emulated-phone browser checks with no page errors, failed site assets or horizontal overflow. Live evidence retained under evidence/nightly-2026-12-17/live/.
