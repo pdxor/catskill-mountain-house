@@ -11,3 +11,5 @@
 .interior-views{display:none;position:absolute;bottom:135px;left:50%;transform:translateX(-50%)}.dining-detail .interior-views{display:flex}.interior-views button{padding:11px 16px;background:#f6f4e9ed;color:#234436;border-radius:3px;font-size:10px;border:1px solid #23443633}.interior-views button.active{background:#234436;color:#fff6df}@media(max-width:760px){.interior-views{bottom:152px}.interior-views button{font-size:9px;padding:10px 12px}}
 
 .detail-views{max-width:calc(100% - 28px);flex-wrap:wrap;justify-content:center}@media(max-width:760px){.detail-views{width:calc(100% - 28px);gap:5px}.detail-views button{font-size:8px;padding:9px 8px}}
+
+.interior-views{gap:8px;white-space:nowrap}

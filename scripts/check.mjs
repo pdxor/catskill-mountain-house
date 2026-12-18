@@ -8,7 +8,7 @@ for(const mobile of [false,true]){
  page.on('pageerror',e=>errors.push(String(e)));page.on('response',r=>{if(r.status()>=400&&r.url().startsWith(url))errors.push(`${r.status()} ${r.url()}`)});
  await page.goto(url);await page.waitForFunction(()=>window.twin?.ready,{timeout:90000});await page.waitForTimeout(1500);
  await page.screenshot({path:`evidence/${mobile?'phone':'desktop'}-arrival.png`});
- for(const view of ['piazza','promenade','capitals','shutters','dining','chandelier','landscape']){await page.locator(`[data-view="${view}"]`).click();await page.waitForTimeout(2100);if(await page.evaluate(()=>window.twin.view)!==view)throw Error('View did not change');await page.screenshot({path:`evidence/${mobile?'phone':'desktop'}-${view}.png`})}
+ for(const view of ['piazza','promenade','capitals','shutters','dining','chandelier','window','landscape']){await page.locator(`[data-view="${view}"]`).click();await page.waitForTimeout(2100);if(await page.evaluate(()=>window.twin.view)!==view)throw Error('View did not change');await page.screenshot({path:`evidence/${mobile?'phone':'desktop'}-${view}.png`})}
  await page.locator('#archive').click();if(!await page.locator('#archive-dialog').isVisible())throw Error('Archive not visible');await page.locator('#archive-dialog .close').click();await page.locator('#sources').click();await page.locator('#sources-dialog .close').click();
  if(!mobile){await page.locator('#trees').click();if(await page.locator('#trees').getAttribute('aria-pressed')!=='false')throw Error('Tree toggle failed')}
  const report={mobile,errors,state:await page.evaluate(()=>window.twin),overflow:await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)};reports.push(report);await page.close();

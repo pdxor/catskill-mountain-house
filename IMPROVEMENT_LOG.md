@@ -151,3 +151,15 @@ Build and whitespace checks passed. All eight destinations, dialogs and tree tog
 ### Published verification
 
 Commit 7783028 pushed. Netlify production deploy 6b2356928f29b254d03a321a is ready. Published hotel GLB is byte-identical to the tested export. All eight live destinations passed desktop and emulated-phone browser checks with no page errors, failed site assets or horizontal overflow. Live evidence retained under evidence/nightly-2026-12-16/live/.
+
+## December 17, 2026 — dining window inspection viewpoint
+
+Initial Git status clean. Read source, provenance, verification and previous log; opened all eight existing live views on desktop and phone, inspected piazza shutters and dining room against the existing LOC east-facade photograph and published figure 8 floor plan (https://www.loc.gov/pictures/item/2016810546/ and https://www.pioneeramerica.org/past2014/past2014artallen.html). The phone dining view faces along the room and cannot show the windows closely. Added a dedicated interior window destination, accessible beside the chandelier control, centered on the east-side glazing with wider phone framing. Extended browser checks to the ninth destination.
+
+Blender MCP confirmed the current source scene; no geometry or texture changes were needed for this navigation pass. Existing real CC0 timber textures and registration are preserved. No newly verified interior photography or historical dimensions are claimed; the viewpoint labels sash divisions, trim, finishes and dimensions as inferred. No new asset downloads or rights assumptions.
+
+Next priorities: improve the remaining simplified window trim only when supported by better evidence; locate the primary NYPL menu and original Van Zandt interior images.
+
+### Local verification
+
+Production build passed (existing bundle-size advisory). Nine destinations, archive/source dialogs and tree toggle passed at 1440 x 1000 desktop and 390 x 844 emulated phone, without page errors, failed site assets or horizontal overflow. Reviewed new desktop and phone window captures. The close-up makes the remaining simplified lateral reveals visible; refining those is a next priority. Before/after evidence retained under evidence/nightly-2026-12-17/. Physical devices not tested.

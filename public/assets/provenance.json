@@ -51,6 +51,11 @@
       "updated": "2026-12-12",
       "details": "Five existing six-arm illustrative chandeliers now have connecting brass arms, sockets, hubs and ceiling mounts",
       "accuracy": "Geometry completion only: fixture type, fuel, layout, finish and dimensions are unverified; no interior-photo match claimed"
+    },
+    "windowView": {
+      "updated": "2026-12-17",
+      "details": "Interior close-up of east-side dining windows, with wider phone framing",
+      "accuracy": "Navigation aid for existing inferred glazing; not a newly verified historical interior"
     }
   },
   "sources": [
