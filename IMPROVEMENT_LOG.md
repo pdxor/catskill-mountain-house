@@ -167,3 +167,15 @@ Production build passed (existing bundle-size advisory). Nine destinations, arch
 ### Published verification
 
 Commit 50fc968 pushed. Netlify production deploy 6b2486d24deebaea1a74c7a2 is ready. Published application bundle is byte-identical to the tested build. All nine live destinations passed desktop and emulated-phone browser checks with no page errors, failed site assets or horizontal overflow. Live evidence retained under evidence/nightly-2026-12-17/live/.
+
+## December 18, 2026 — close ground-floor window side gaps
+
+Initial Git status clean. Read source, provenance, verification and previous log. Opened all nine live destinations on desktop and phone; reviewed window and promenade close-ups against the existing LOC exterior and published floor plan: https://www.loc.gov/pictures/item/2016810546/ and https://www.pioneeramerica.org/past2014/past2014artallen.html (figure 8). The window view exposed open lateral strips showing the exterior shutters through the wall.
+
+Blender MCP added 116 lateral infill blocks around 58 ground-floor front/rear windows as one mesh, using existing glazing and pier bounds. The infill is slightly recessed behind the trim to avoid coplanar faces. Assertions locate all 58 existing glazing boxes. Reproducible script: scripts/refine_ground_reveals.py, after refine_remaining_windows.py. Underlying window sizes, profiles and finishes remain inferred; no verified interior-photo match is claimed.
+
+Added 1,392 triangles and 75,896 bytes; hotel GLB now 4,961,940 bytes. Existing real CC0 timber textures, rights and UV registration unchanged; no new image acquisition or texture replacement. Earlier architecture refinements retained. Next priorities: assess remaining upper-row reveal gaps, obtain higher-resolution sash evidence, locate primary NYPL menu and Van Zandt interior photographs.
+
+### Local verification
+
+Build and whitespace checks passed. Nine destinations, dialogs and tree toggle passed at desktop 1440 x 1000 and emulated phone 390 x 844 with no page errors, failed local assets or horizontal overflow. Reviewed corrected window screenshots on both sizes: lateral strips now show recessed wall infill instead of exterior shutters. GLB contains the new single mesh and both existing timber texture maps. Before/after images and export report retained under evidence/nightly-2026-12-18/. Physical-device performance unmeasured.

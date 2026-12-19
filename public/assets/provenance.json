@@ -34,6 +34,12 @@
       "scope": "All three main front and rear window rows; piazza-level front completed December 15, remaining five rows December 16",
       "correction": "Header bottom and sill-wall top aligned to existing glazing bounds, removing wall strips over the panes",
       "accuracy": "Model overlap correction only; underlying window size and sash division remain inferred"
+    },
+    "groundWindowReveals": {
+      "updated": "2026-12-18",
+      "scope": "58 ground-floor windows on main front and rear walls",
+      "correction": "Lateral infill closes open strips between existing glass and wall piers, slightly recessed behind trim",
+      "accuracy": "Geometry completion using authored dimensions; not measured historical reveals. Existing inferred sash and materials retained."
     }
   },
   "interior": {
