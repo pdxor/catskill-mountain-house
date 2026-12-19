@@ -179,3 +179,7 @@ Added 1,392 triangles and 75,896 bytes; hotel GLB now 4,961,940 bytes. Existing 
 ### Local verification
 
 Build and whitespace checks passed. Nine destinations, dialogs and tree toggle passed at desktop 1440 x 1000 and emulated phone 390 x 844 with no page errors, failed local assets or horizontal overflow. Reviewed corrected window screenshots on both sizes: lateral strips now show recessed wall infill instead of exterior shutters. GLB contains the new single mesh and both existing timber texture maps. Before/after images and export report retained under evidence/nightly-2026-12-18/. Physical-device performance unmeasured.
+
+### Published verification
+
+Commit c65ae65 pushed. Netlify production deploy 6b25d836d8a074ad58b5c34c is ready. Published hotel GLB is byte-identical to the tested export. All nine live destinations passed desktop and emulated-phone browser checks with no page errors, failed site assets or horizontal overflow. Live evidence retained under evidence/nightly-2026-12-18/live/.
