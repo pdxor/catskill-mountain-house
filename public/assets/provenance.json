@@ -40,6 +40,12 @@
       "scope": "58 ground-floor windows on main front and rear walls",
       "correction": "Lateral infill closes open strips between existing glass and wall piers, slightly recessed behind trim",
       "accuracy": "Geometry completion using authored dimensions; not measured historical reveals. Existing inferred sash and materials retained."
+    },
+    "upperWindowReveals": {
+      "updated": "2026-12-19",
+      "scope": "101 upper-floor front/rear windows; 15 previously detailed piazza windows preserved",
+      "correction": "Recessed lateral infill closes through-wall gaps beside existing glazing",
+      "accuracy": "Model completion using authored bounds; historical dimensions and sash details remain inferred"
     }
   },
   "interior": {

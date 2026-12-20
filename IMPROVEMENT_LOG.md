@@ -183,3 +183,15 @@ Build and whitespace checks passed. Nine destinations, dialogs and tree toggle p
 ### Published verification
 
 Commit c65ae65 pushed. Netlify production deploy 6b25d836d8a074ad58b5c34c is ready. Published hotel GLB is byte-identical to the tested export. All nine live destinations passed desktop and emulated-phone browser checks with no page errors, failed site assets or horizontal overflow. Live evidence retained under evidence/nightly-2026-12-18/live/.
+
+## December 19, 2026 — upper-floor window side gaps
+
+Initial Git status clean. Read source, provenance, verification and prior log. Opened all nine existing live destinations on desktop and phone; reviewed capital and dining-window close-ups and compared the existing LOC east-facade photograph with the published floor plan: https://www.loc.gov/pictures/item/2016810546/ and https://www.pioneeramerica.org/past2014/past2014artallen.html (figure 8). Added an upper-facade fly-in and captured the unchanged model there before repair: open strips beside glass exposed the opposite wall and floor.
+
+Blender MCP filled lateral gaps at 101 upper-floor windows with 202 recessed blocks combined into one mesh; 15 previously detailed front piazza windows are excluded. Assertions locate all affected existing glass boxes. Script: scripts/refine_upper_reveals.py after refine_ground_reveals.py. Bounds are authored model dimensions, not historical measurements. The new Upper windows control includes wider phone framing and explicit inference labels. Exterior sash details on these simplified windows remain unfinished.
+
+Added 2,424 triangles and 131,620 bytes; hotel GLB is 5,093,560 bytes. Ground-floor and earlier refinements retained. Existing real CC0 timber textures and registration unchanged; no new archival imagery acquired or interior-photo match claimed. Next priorities: photo-supported exterior sash detail outside the piazza, primary NYPL menu and original Van Zandt interior sources.
+
+### Local verification
+
+Build and whitespace checks passed. All ten destinations, dialogs and tree toggle passed desktop 1440 x 1000 and emulated phone 390 x 844 with no page errors, failed local assets or horizontal overflow. Reviewed upper-window before/after screenshots on desktop and the corrected phone view; lateral through-wall gaps are closed. Export retains ground-floor and upper infill meshes and both timber maps. Evidence saved under evidence/nightly-2026-12-19/. Physical-device performance unmeasured.
