@@ -211,3 +211,7 @@ One added mesh, 432 bars, 5,184 triangles; hotel GLB is 5,374,224 bytes (280,664
 ### Local verification
 
 Build and whitespace checks passed. All ten destinations, dialogs and tree toggle passed desktop 1440 x 1000 and emulated phone 390 x 844 without page errors, failed local assets or horizontal overflow. Reviewed exterior upper-window framing on desktop and phone and the dining-room regression view. Before/after screenshots and export report retained in evidence/nightly-2026-12-20/. Physical-device performance remains unmeasured.
+
+### Published verification
+
+Commit 7c64f7c pushed. Netlify production deploy 6b287bad88dba36b7a824f97 is ready. Published hotel GLB is byte-identical to the tested export. All ten live destinations passed desktop and emulated-phone browser checks without page errors, failed site assets or horizontal overflow. Live evidence retained under evidence/nightly-2026-12-20/live/.
