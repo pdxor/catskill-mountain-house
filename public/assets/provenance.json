@@ -46,6 +46,13 @@
       "scope": "101 upper-floor front/rear windows; 15 previously detailed piazza windows preserved",
       "correction": "Recessed lateral infill closes through-wall gaps beside existing glazing",
       "accuracy": "Model completion using authored bounds; historical dimensions and sash details remain inferred"
+    },
+    "eastSash": {
+      "updated": "2026-12-20",
+      "scope": "72 east-facade windows outside the previously detailed 15 piazza openings",
+      "correction": "Exterior sash bars placed ahead of glass; original interior bars retained",
+      "reference": "LOC east-facade photograph, existing archive-east.jpg",
+      "accuracy": "Visible framing is photo-supported; existing four-pane layout, dimensions and profiles remain inferred, not measured from the photograph"
     }
   },
   "interior": {

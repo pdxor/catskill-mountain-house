@@ -199,3 +199,15 @@ Build and whitespace checks passed. All ten destinations, dialogs and tree toggl
 ### Published verification
 
 Commit 69d0930 pushed. Netlify production deploy 6b272a6229385d9179dd0a85 is ready. Published hotel GLB is byte-identical to the tested export. All ten live destinations passed desktop and emulated-phone browser checks with no page errors, failed site assets or horizontal overflow. Live evidence retained under evidence/nightly-2026-12-19/live/.
+
+## December 20, 2026 — exterior sash across the east facade
+
+Initial Git status clean. Read source, provenance, verification and previous log. Opened all ten live destinations at desktop and phone sizes; inspected upper-facade and dining views against the existing LOC facade photograph and published plan: https://www.loc.gov/pictures/item/2016810546/ and https://www.pioneeramerica.org/past2014/past2014artallen.html (figure 8). Exterior window framing is visible in the photograph, but the model outside the piazza showed uninterrupted glass because the original bars sit behind it.
+
+Blender MCP added exterior sash bars to 72 east-facade windows, excluding the 15 already detailed piazza openings. Retained the existing inferred four-pane arrangement and dimensions; no claim that this pane count or profile was measured from the source. Original interior bars are retained. Script: scripts/refine_east_sash.py after refine_upper_reveals.py. Assertions locate all 72 glazing boxes.
+
+One added mesh, 432 bars, 5,184 triangles; hotel GLB is 5,374,224 bytes (280,664-byte increase). Earlier architecture and both real CC0 timber maps retained. No texture replacement, changed registration or new archival image acquisition. Next priorities: verify rear-facade sash evidence before extending the treatment, improve remaining simplified shutters, locate primary NYPL menu and Van Zandt interior sources.
+
+### Local verification
+
+Build and whitespace checks passed. All ten destinations, dialogs and tree toggle passed desktop 1440 x 1000 and emulated phone 390 x 844 without page errors, failed local assets or horizontal overflow. Reviewed exterior upper-window framing on desktop and phone and the dining-room regression view. Before/after screenshots and export report retained in evidence/nightly-2026-12-20/. Physical-device performance remains unmeasured.
