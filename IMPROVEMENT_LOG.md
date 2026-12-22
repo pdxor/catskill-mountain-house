@@ -227,3 +227,7 @@ One added mesh, 1,160 louvers, 17,400 triangles; hotel GLB is 6,314,548 bytes (9
 ### Local verification
 
 Build and whitespace checks passed. All ten destinations, dialogs and tree toggle passed at desktop 1440 x 1000 and emulated phone 390 x 844 without page errors, failed local assets or horizontal overflow. Reviewed upper-shutter desktop and phone close-ups. Added geometry uses one mesh/draw call; the final trees-on report is 52 draw calls and 1,594,744 triangles including terrain and forest. Before/after screenshots and export report retained under evidence/nightly-2026-12-21/. Physical-device performance unmeasured.
+
+### Published verification
+
+Commit d5a945a pushed. Netlify production deploy 6b29cc950d448804e3391ccd is ready. Published hotel GLB is byte-identical to the tested export. All ten live destinations passed desktop and emulated-phone browser checks without page errors, failed site assets or horizontal overflow. Live evidence retained under evidence/nightly-2026-12-21/live/.
