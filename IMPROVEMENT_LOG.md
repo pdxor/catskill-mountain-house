@@ -215,3 +215,15 @@ Build and whitespace checks passed. All ten destinations, dialogs and tree toggl
 ### Published verification
 
 Commit 7c64f7c pushed. Netlify production deploy 6b287bad88dba36b7a824f97 is ready. Published hotel GLB is byte-identical to the tested export. All ten live destinations passed desktop and emulated-phone browser checks without page errors, failed site assets or horizontal overflow. Live evidence retained under evidence/nightly-2026-12-20/live/.
+
+## December 21, 2026 — upper east-facade shutter relief
+
+Initial Git status clean. Read source, provenance, verification and previous log. Opened all ten live destinations on desktop and phone; inspected upper-facade and dining-window views against existing LOC facade, 1897 piazza photograph and published floor plan. Sources: https://www.loc.gov/pictures/item/2016810546/ and https://www.pioneeramerica.org/past2014/past2014artallen.html (figures 8–9). Upper shutters were flat panels despite the louvered form visible in the archival evidence.
+
+Blender MCP added framed relief to 58 existing upper east-facade shutter panels: two stiles, three rails and twenty angled louvers each. Connected-component inspection asserts exactly 58 target panels. The treatment extends the earlier piazza interpretation; slat count, profile, dimensions and green color are not measured historical facts. Script: scripts/refine_upper_shutters.py after refine_east_sash.py. Existing panels and all earlier detail remain.
+
+One added mesh, 1,160 louvers, 17,400 triangles; hotel GLB is 6,314,548 bytes (940,324-byte increase). Existing real CC0 timber texture maps, rights and UV registration remain unchanged. No new photographic texture or verified interior image acquired. Next priorities: consider geometry sharing/compression before extending dense louvers further; verify rear sash evidence; pursue original interior images and the primary NYPL menu record.
+
+### Local verification
+
+Build and whitespace checks passed. All ten destinations, dialogs and tree toggle passed at desktop 1440 x 1000 and emulated phone 390 x 844 without page errors, failed local assets or horizontal overflow. Reviewed upper-shutter desktop and phone close-ups. Added geometry uses one mesh/draw call; the final trees-on report is 52 draw calls and 1,594,744 triangles including terrain and forest. Before/after screenshots and export report retained under evidence/nightly-2026-12-21/. Physical-device performance unmeasured.

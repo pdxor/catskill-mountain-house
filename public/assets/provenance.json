@@ -27,7 +27,7 @@
       "updated": "2026-12-14",
       "reference": "LOC exterior photographs and Courtney Allen 2014 figure 9 piazza photograph",
       "details": "Thirty piazza-level shutter panels receive stiles, three rails and twenty angled louvers each; fifteen window openings receive jamb infill and exterior sash bars in front of the glazing",
-      "uncertainty": "Additive relief on inferred existing panels; count, dimensions, profile and green finish are interpretive. Other shutters remain simplified."
+      "uncertainty": "Additive relief on inferred existing panels; count, dimensions, profile and green finish are interpretive. Upper east-facade row refined December 21; other shutters remain simplified."
     },
     "windowClearance": {
       "updated": "2026-12-16",
@@ -53,6 +53,13 @@
       "correction": "Exterior sash bars placed ahead of glass; original interior bars retained",
       "reference": "LOC east-facade photograph, existing archive-east.jpg",
       "accuracy": "Visible framing is photo-supported; existing four-pane layout, dimensions and profiles remain inferred, not measured from the photograph"
+    },
+    "upperShutters": {
+      "updated": "2026-12-21",
+      "scope": "58 shutters on the upper east-facade row",
+      "reference": "LOC east-facade photograph and Allen 2014 figure 9 piazza photograph",
+      "details": "Stiles, three rails and twenty angled louvers per panel, matching the existing interpretive piazza treatment",
+      "uncertainty": "Louvered form is photo-informed; slat count, dimensions, profile and green finish are inferred. Other undetailed shutters remain simplified."
     }
   },
   "interior": {
