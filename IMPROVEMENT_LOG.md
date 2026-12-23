@@ -231,3 +231,15 @@ Build and whitespace checks passed. All ten destinations, dialogs and tree toggl
 ### Published verification
 
 Commit d5a945a pushed. Netlify production deploy 6b29cc950d448804e3391ccd is ready. Published hotel GLB is byte-identical to the tested export. All ten live destinations passed desktop and emulated-phone browser checks without page errors, failed site assets or horizontal overflow. Live evidence retained under evidence/nightly-2026-12-21/live/.
+
+## December 22, 2026 — reduce facade shadow artifacts
+
+Initial Git status clean. Read source, provenance, verification and previous log. Opened all ten live destinations on desktop and phone; reviewed upper-facade and dining views against the existing LOC photograph and published floor plan (https://www.loc.gov/pictures/item/2016810546/ and https://www.pioneeramerica.org/past2014/past2014artallen.html). Diagonal rendering bands crossed wall, sash, glass and shutters independently of the photographed architecture.
+
+Changed directional-light depth bias from -0.0002 to -0.001, retaining normal bias 0.1, 2048-square shadow map and existing light position. Preliminary close-ups show substantially reduced banding, with column shadows on the promenade retained and no obvious new dining-room light leak. Lighting remains illustrative, not a measured historical sun position. This is a renderer correction; no Blender model mutation was needed.
+
+Geometry, model bytes, textures and UV registration unchanged. Existing real CC0 timber imagery retained; no new source images acquired. Before views and targeted shadow comparisons retained in evidence/nightly-2026-12-22/ and evidence/shadow-*.png. Next priorities: geometry compression before more dense louvers, rear-facade evidence, original interior imagery and primary NYPL menu record.
+
+### Local verification
+
+Build and whitespace checks passed. All ten destinations, dialogs and tree toggle passed desktop 1440 x 1000 and emulated phone 390 x 844 with no page errors, failed local assets or horizontal overflow. Reviewed corrected desktop facade, promenade, dining room and phone upper-facade view. Rendering still uses 52 draw calls and 1,594,744 triangles with trees. Before/after evidence retained under evidence/nightly-2026-12-22/. Physical-device performance unmeasured.
