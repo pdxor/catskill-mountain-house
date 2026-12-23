@@ -243,3 +243,7 @@ Geometry, model bytes, textures and UV registration unchanged. Existing real CC0
 ### Local verification
 
 Build and whitespace checks passed. All ten destinations, dialogs and tree toggle passed desktop 1440 x 1000 and emulated phone 390 x 844 with no page errors, failed local assets or horizontal overflow. Reviewed corrected desktop facade, promenade, dining room and phone upper-facade view. Rendering still uses 52 draw calls and 1,594,744 triangles with trees. Before/after evidence retained under evidence/nightly-2026-12-22/. Physical-device performance unmeasured.
+
+### Published verification
+
+Commit ae5c5cf pushed. Netlify production deploy 6b2b1d3fe9078474d07af3c2 is ready. Published application bundle is byte-identical to the tested build. All ten live destinations passed desktop and emulated-phone browser checks without page errors, failed site assets or horizontal overflow. Live evidence retained under evidence/nightly-2026-12-22/live/.
