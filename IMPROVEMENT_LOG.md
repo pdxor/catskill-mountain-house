@@ -259,3 +259,7 @@ This is an inspection-interface improvement; no Blender model changes were neede
 ### Local verification
 
 Production build passed. All ten destinations, dialogs and tree toggle passed desktop 1440 x 1000 and emulated phone 390 x 844 without page errors, failed local assets or horizontal overflow. Clear view passed additional assertions at promenade, upper facade and interior window destinations, including keyboard/button restoration and unchanged destination. Reviewed desktop promenade and phone upper-facade clear screenshots. Evidence retained under evidence/nightly-2026-12-23/. Physical devices not tested.
+
+### Published verification
+
+Commit 26e3302 pushed. Netlify production deploy 6b2c6fcc124704383f985224 is ready. Published application bundle is byte-identical to the tested build. All ten live destinations and clear-view hide/restore checks passed desktop and emulated phone without page errors, failed site assets or horizontal overflow. Live evidence retained under evidence/nightly-2026-12-23/live/.
