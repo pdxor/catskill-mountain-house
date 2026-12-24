@@ -13,3 +13,5 @@
 .detail-views{max-width:calc(100% - 28px);flex-wrap:wrap;justify-content:center}@media(max-width:760px){.detail-views{width:calc(100% - 28px);gap:5px}.detail-views button{font-size:8px;padding:9px 8px}}
 
 .interior-views{gap:8px;white-space:nowrap}
+
+#clear-view{position:fixed;top:82px;right:38px;z-index:2;min-height:44px;padding:10px 15px;border:1px solid #19332d44;border-radius:24px;background:#f6f4e9ed;color:#19332d;font-size:11px}.clear-view header,.clear-view main,.clear-view .map-card,.clear-view nav{display:none!important}.clear-view #world::after{display:none}.clear-view footer>span:nth-child(2),.clear-view footer>button{display:none}.clear-view #status{background:#f6f4e9e8;padding:6px 8px;border-radius:3px}@media(max-width:760px){#clear-view{top:66px;right:20px;font-size:10px;min-height:34px;padding:7px 12px}}

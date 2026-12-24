@@ -247,3 +247,15 @@ Build and whitespace checks passed. All ten destinations, dialogs and tree toggl
 ### Published verification
 
 Commit ae5c5cf pushed. Netlify production deploy 6b2b1d3fe9078474d07af3c2 is ready. Published application bundle is byte-identical to the tested build. All ten live destinations passed desktop and emulated-phone browser checks without page errors, failed site assets or horizontal overflow. Live evidence retained under evidence/nightly-2026-12-22/live/.
+
+## December 23, 2026 — unobstructed close-up inspection
+
+Initial Git status clean. Read source, provenance, verification and previous log. Opened all ten live destinations at desktop and phone sizes; reviewed phone upper-facade and interior window screenshots alongside the existing LOC facade image and published plan (https://www.loc.gov/pictures/item/2016810546/ and https://www.pioneeramerica.org/past2014/past2014artallen.html). Large labels and gradients obscured parts of the architecture during close inspection.
+
+Added a Clear view toggle that hides the header, large text panels, map and navigation and removes screen gradients without changing the current camera destination. A small reconstruction-status label remains, including interpretive-interior wording. Show controls restores the interface; H toggles and Escape restores it. Keyboard shortcuts ignore open dialogs, editable fields and modifier keys. Existing orbit controls remain available. Extended browser checks verify panel hiding, gradient removal, retained status label, unchanged destination and restoration by button, H and Escape.
+
+This is an inspection-interface improvement; no Blender model changes were needed. Geometry, real CC0 timber textures, UV registration and rights are unchanged. No new historical evidence or image acquisition is claimed. Next priorities: geometry compression before adding more dense louvers, verified rear-facade references and original interior imagery.
+
+### Local verification
+
+Production build passed. All ten destinations, dialogs and tree toggle passed desktop 1440 x 1000 and emulated phone 390 x 844 without page errors, failed local assets or horizontal overflow. Clear view passed additional assertions at promenade, upper facade and interior window destinations, including keyboard/button restoration and unchanged destination. Reviewed desktop promenade and phone upper-facade clear screenshots. Evidence retained under evidence/nightly-2026-12-23/. Physical devices not tested.
