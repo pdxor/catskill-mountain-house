@@ -271,3 +271,5 @@ Started with a clean tree. Reviewed the promenade, upper windows and dining wind
 The existing archive-east.jpg comes from https://www.loc.gov/pictures/item/2016810546/ (Detroit Publishing Co., no known restrictions on publication). The plan at https://www.pioneeramerica.org/past2014/past2014artallen.html remains research-only. No images were registered as textures. Blender MCP was unavailable. This camera and comparison update leaves geometry and material registration intact. Next examine the missing flagpole and angular terrain pad against the photograph and plan.
 
 Production build and Chrome preview checks covered eleven destinations at 1440 × 1000 and emulated 390 × 844, including image decoding, dialog dismissal and Clear view. Baseline and preview captures are under evidence/nightly-2026-12-29/. Physical phones untested.
+
+Published commit 3c4e248 to GitHub. Netlify deploy 6b353dca5c0b38e7ca324c4b reported ready. All eleven production destinations and photo comparison controls passed on desktop and emulated phone without page errors, failed site assets or overflow. Live captures saved alongside the baseline.
