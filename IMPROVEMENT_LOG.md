@@ -263,3 +263,11 @@ Production build passed. All ten destinations, dialogs and tree toggle passed de
 ### Published verification
 
 Commit 26e3302 pushed. Netlify production deploy 6b2c6fcc124704383f985224 is ready. Published application bundle is byte-identical to the tested build. All ten live destinations and clear-view hide/restore checks passed desktop and emulated phone without page errors, failed site assets or horizontal overflow. Live evidence retained under evidence/nightly-2026-12-23/live/.
+
+## December 29, 2026 — East lawn photo comparison
+
+Started with a clean tree. Reviewed the promenade, upper windows and dining window against the existing facade image and figure 8 plan. From The piazza, choose East lawn and Compare historic photo. The camera looks from the southeast along the dining wing toward the stairs. The desktop and narrower phone compositions are visual approximations. Closing the photo preserves the view. Clear view removes the surrounding labels.
+
+The existing archive-east.jpg comes from https://www.loc.gov/pictures/item/2016810546/ (Detroit Publishing Co., no known restrictions on publication). The plan at https://www.pioneeramerica.org/past2014/past2014artallen.html remains research-only. No images were registered as textures. Blender MCP was unavailable. This camera and comparison update leaves geometry and material registration intact. Next examine the missing flagpole and angular terrain pad against the photograph and plan.
+
+Production build and Chrome preview checks covered eleven destinations at 1440 × 1000 and emulated 390 × 844, including image decoding, dialog dismissal and Clear view. Baseline and preview captures are under evidence/nightly-2026-12-29/. Physical phones untested.
