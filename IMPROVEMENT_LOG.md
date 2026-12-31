@@ -273,3 +273,11 @@ The existing archive-east.jpg comes from https://www.loc.gov/pictures/item/20168
 Production build and Chrome preview checks covered eleven destinations at 1440 × 1000 and emulated 390 × 844, including image decoding, dialog dismissal and Clear view. Baseline and preview captures are under evidence/nightly-2026-12-29/. Physical phones untested.
 
 Published commit 3c4e248 to GitHub. Netlify deploy 6b353dca5c0b38e7ca324c4b reported ready. All eleven production destinations and photo comparison controls passed on desktop and emulated phone without page errors, failed site assets or overflow. Live captures saved alongside the baseline.
+
+## December 30, 2026 — paired East lawn views
+
+Started clean. Reviewed the live lawn, promenade, upper and dining window views alongside the east photograph and the floor plan in figure 8 of https://www.pioneeramerica.org/past2014/past2014artallen.html (research only). Compare historic photo now renders a second view from the loaded scene each time the panel opens. Both images remain visible together, stacked on narrow screens. A dedicated 43° camera at (34, 5, 79) looks toward (12, 6, 17) in viewer coordinates with the photograph's aspect ratio. Framing is approximate. The visitor's orbit stays independent.
+
+The existing Detroit Publishing Co. photograph (https://www.loc.gov/pictures/item/2016810546/, no known restrictions on publication) remains separate from the model materials. Blender MCP was disconnected. Existing geometry and texture registration remain unchanged. Next address the missing flagpole and exposed rock along the abrupt lawn edge using Blender.
+
+The production build passed all eleven preview destinations on desktop and emulated phone, including the new nonblank render and comparison width checks. Visually reviewed both layouts. Evidence saved under evidence/nightly-2026-12-30/.

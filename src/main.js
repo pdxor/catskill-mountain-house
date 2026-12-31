@@ -32,5 +32,26 @@ function setClearView(enabled){document.body.classList.toggle('clear-view',enabl
 $('#clear-view').onclick=()=>setClearView(!document.body.classList.contains('clear-view'));
 addEventListener('keydown',e=>{if(e.repeat||e.ctrlKey||e.altKey||e.metaKey||document.querySelector('dialog[open]')||e.target.matches('input,textarea,select,[contenteditable]'))return;if(e.key.toLowerCase()==='h'){e.preventDefault();setClearView(!document.body.classList.contains('clear-view'))}else if(e.key==='Escape'&&document.body.classList.contains('clear-view'))setClearView(false)});
 
-$('#compare').onclick=()=>$('#photo').showModal();
+// Render a fixed reference angle once, independently of the visitor's orbit.
+$('#compare').onclick=()=>{
+  const panel=$('#east-render');
+  const ref=new THREE.PerspectiveCamera(43,1024/823,.1,16000);
+  ref.position.set(34,5,79);
+  ref.lookAt(12,6,17);
+  const viewport=renderer.getViewport(new THREE.Vector4());
+  const width=Math.min(1024,viewport.z,viewport.w*ref.aspect);
+  const height=width/ref.aspect;
+  panel.width=Math.round(width*renderer.getPixelRatio());
+  panel.height=Math.round(height*renderer.getPixelRatio());
+  try{
+    renderer.setViewport(0,0,width,height);
+    renderer.render(scene,ref);
+    const canvas=renderer.domElement;
+    panel.getContext('2d').drawImage(canvas,0,canvas.height-panel.height,panel.width,panel.height,0,0,panel.width,panel.height);
+  }finally{
+    renderer.setViewport(viewport);
+    renderer.render(scene,camera);
+  }
+  $('#photo').showModal();
+};
 $('#photo .close').onclick=()=>$('#photo').close();

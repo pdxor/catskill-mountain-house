@@ -11,6 +11,13 @@ for(const mobile of [false,true]){
  for(const view of ['piazza','lawn','promenade','capitals','shutters','upper','dining','chandelier','window','landscape']){await page.locator(`[data-view="${view}"]`).click();await page.waitForTimeout(2100);if(await page.evaluate(()=>window.twin.view)!==view)throw Error('View did not change');await page.screenshot({path:`evidence/${mobile?'phone':'desktop'}-${view}.png`});
  if(view==='lawn'){
    await page.locator('#compare').click();
+   const valid=await page.locator('#east-render').evaluate(c=>{
+     const pixels=c.getContext('2d').getImageData(0,0,c.width,c.height).data;
+     const colors=new Set();
+     for(let i=0;i<pixels.length;i+=400)colors.add(pixels[i]);
+     return colors.size>30 && c.closest('dialog').scrollWidth<=c.closest('dialog').clientWidth;
+   });
+   if(!valid)throw Error('Blank or overflowing comparison');
    await page.locator('#photo img').evaluate(img=>img.decode());
    await page.screenshot({path:'evidence/'+(mobile?'phone':'desktop')+'-photo.png'});
    await page.locator('#photo .close').click();

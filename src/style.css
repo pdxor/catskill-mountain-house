@@ -20,3 +20,10 @@
 #photo img{display:block;width:100%;max-height:62vh;object-fit:contain}
 #photo a{text-decoration:underline}
 #photo .close{background:#f6f3e8;border-radius:50%}
+
+#photo{max-width:1200px;padding:42px 22px 18px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pair figure{margin:0;min-width:0}
+.pair figcaption{font-size:12px;font-weight:600;margin-bottom:8px}
+#photo .pair :is(canvas,img){display:block;width:100%;height:auto;max-height:none}
+@media(max-width:680px){.pair{grid-template-columns:1fr}#photo{padding:40px 14px 12px;max-height:94dvh}#photo p{font-size:11px}}
