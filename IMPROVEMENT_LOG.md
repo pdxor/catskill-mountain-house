@@ -281,3 +281,5 @@ Started clean. Reviewed the live lawn, promenade, upper and dining window views 
 The existing Detroit Publishing Co. photograph (https://www.loc.gov/pictures/item/2016810546/, no known restrictions on publication) remains separate from the model materials. Blender MCP was disconnected. Existing geometry and texture registration remain unchanged. Next address the missing flagpole and exposed rock along the abrupt lawn edge using Blender.
 
 The production build passed all eleven preview destinations on desktop and emulated phone, including the new nonblank render and comparison width checks. Visually reviewed both layouts. Evidence saved under evidence/nightly-2026-12-30/.
+
+Published commit 91e63c4. Netlify deploy 6b35a8bd14158a864325c8b4 ready. All eleven live destinations passed on desktop and emulated phone with comparison rendering and dismissal verified. No page errors, missing site assets or horizontal overflow.
