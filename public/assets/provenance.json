@@ -60,6 +60,12 @@
       "reference": "LOC east-facade photograph and Allen 2014 figure 9 piazza photograph",
       "details": "Stiles, three rails and twenty angled louvers per panel, matching the existing interpretive piazza treatment",
       "uncertainty": "Louvered form is photo-informed; slat count, dimensions, profile and green finish are inferred. Other undetailed shutters remain simplified."
+    },
+    "flagpole": {
+      "updated": "2026-12-31",
+      "reference": "Allen figure 8 and LOC east photograph, see sources",
+      "registration": "Approximate plan offsets using 87 m frontage. Blender X east 17 m, Y north 32 m, anchored to the terrain mesh.",
+      "uncertainty": "Photo and plan differ in apparent placement. The bare tapered pole, 16.16 m height, base, cap and finish are interpretive."
     }
   },
   "interior": {

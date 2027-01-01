@@ -283,3 +283,9 @@ The existing Detroit Publishing Co. photograph (https://www.loc.gov/pictures/ite
 The production build passed all eleven preview destinations on desktop and emulated phone, including the new nonblank render and comparison width checks. Visually reviewed both layouts. Evidence saved under evidence/nightly-2026-12-30/.
 
 Published commit 91e63c4. Netlify deploy 6b35a8bd14158a864325c8b4 ready. All eleven live destinations passed on desktop and emulated phone with comparison rendering and dismissal verified. No page errors, missing site assets or horizontal overflow.
+
+## 2026-12-31 — East lawn flagpole
+
+Compared exterior and interior camera stops with the archive and plan. The [Detroit Publishing photograph](https://www.loc.gov/pictures/item/2016810546/) shows a foreground pole. [Allen, figure 8](https://www.pioneeramerica.org/past2014/past2014artallen.html) marks it toward the lounge end. Used the plan for approximate placement (17 m east, 32 m north), since the photo and virtual camera do not align precisely. Height, taper, base, cap and paint are estimates. Retained existing texture sources.
+
+Ran scripts/refine_flagpole.py via Blender MCP, anchored the mesh to terrain and exported the hotel. Added The piazza → Flagpole and clarified the East lawn comparison. Build and 12 desktop and mobile stops passed locally, including Clear view. Both ends are visible on the phone in Clear view. Captures in evidence/nightly-2026-12-31/{before,after}. Next compare more angles to constrain pole height and position and refine exposed ledge rock around the foundation.
