@@ -28,4 +28,4 @@ for(const mobile of [false,true]){
  if(!mobile){await page.locator('#trees').click();if(await page.locator('#trees').getAttribute('aria-pressed')!=='false')throw Error('Tree toggle failed')}
  const report={mobile,errors,state:await page.evaluate(()=>window.twin),overflow:await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)};reports.push(report);await page.close();
 }
-await browser.close();fs.writeFileSync('evidence/check.json',JSON.stringify(reports,null,2));console.log(JSON.stringify(reports,null,2));if(reports.some(r=>r.errors.length||r.overflow))process.exit(1);
+await browser.close();fs.writeFileSync('evidence/check.json',JSON.stringify(reports,null,2));console.log(JSON.stringify(reports,null,2));if(reports.some(r=>r.errors.length||r.overflow||r.state.lawnVertices!==1602))process.exit(1);

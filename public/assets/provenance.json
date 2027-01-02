@@ -169,6 +169,21 @@
       "uncertainty": "Representative timber, not original hotel material; age/color/profile inferred.",
       "registrationUpdated": "2026-12-13",
       "reference": "Courtney Allen 2014 figure 9, 1897 piazza photograph; direction inferred visually, board width not measured"
+    },
+    {
+      "title": "Grass Ground",
+      "author": "Charlotte Baglioni / Poly Haven",
+      "url": "https://polyhaven.com/a/grass_ground",
+      "license": "CC0",
+      "licenseURL": "https://polyhaven.com/license",
+      "maps": [
+        "grass_ground_diff_1k.jpg"
+      ],
+      "resolution": 1024,
+      "registrationUpdated": "2027-01-01",
+      "registration": "World XY, 2.51 m repeat with slight UV variation. Feathered overlay 18 mm above level pad, X 5 to 22 m, Y -45 to 43 m. DEM and satellite texture preserved.",
+      "reference": "https://www.loc.gov/pictures/item/2016810546/",
+      "uncertainty": "Grass visible in east photograph. Modern representative material, green tint, shading and irregular grass margin inferred. Exposed rock still uses modern satellite imagery."
     }
   ],
   "rendering": {

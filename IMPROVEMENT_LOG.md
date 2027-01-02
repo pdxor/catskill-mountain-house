@@ -291,3 +291,11 @@ Compared exterior and interior camera stops with the archive and plan. The [Detr
 Ran scripts/refine_flagpole.py via Blender MCP, anchored the mesh to terrain and exported the hotel. Added The piazza → Flagpole and clarified the East lawn comparison. Build and 12 desktop and mobile stops passed locally, including Clear view. Both ends are visible on the phone in Clear view. Captures in evidence/nightly-2026-12-31/{before,after}. Next compare more angles to constrain pole height and position and refine exposed ledge rock around the foundation.
 
 Published 8683730 to Netlify deployment 6b36fc7c12bd9409096c25fb. Live GLB matched the local export byte for byte. All 12 stops passed on desktop and phone with no browser errors or layout overflow. Production captures saved under evidence/nightly-2026-12-31/live.
+
+## 2027-01-01 — Grass along the east front
+
+Inspected the piazza, flagpole, east comparison, dining room and window against the [east photograph](https://www.loc.gov/pictures/item/2016810546/) and [Allen figure 8](https://www.pioneeramerica.org/past2014/past2014artallen.html). The photograph shows turf between the hotel and exposed rock. The plan helps locate the frontage but does not specify a grass boundary.
+
+Added a separate 960,180-byte Blender MCP lawn mesh with [Charlotte Baglioni’s Grass Ground](https://polyhaven.com/a/grass_ground) ([CC0](https://polyhaven.com/license)). The 2.51 m repeat, feathering and inferred tint are documented in provenance. Retained the original terrain and satellite layer. One extra draw call and 2,992 triangles. Run scripts/refine_lawn.py after refine_flagpole.py on a pre-lawn file.
+
+Build and 12 preview stops passed on desktop and emulated phone. Reviewed the transitions at the steps and flagpole. Captures under evidence/nightly-2027-01-01/{before,after}. Next address the stretched satellite pixels on the steep ledge, especially in the East lawn foreground.
